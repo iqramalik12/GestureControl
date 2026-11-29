@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iqramalik12/HandVolumeControl/releases/latest/download/HandVolumeControl-Setup.exe"><img src="https://img.shields.io/badge/Windows-Download-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/iqramalik12/GestureControl/releases/latest/download/HandVolumeControl-Setup.exe"><img src="https://img.shields.io/badge/Windows-Download-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
   &nbsp;
-  <a href="https://github.com/iqramalik12/HandVolumeControl/releases/latest/download/HandVolumeControl-macOS.dmg"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+  <a href="https://github.com/iqramalik12/GestureControl/releases/latest/download/HandVolumeControl-macOS.dmg"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
   &nbsp;
-  <a href="https://github.com/iqramalik12/HandVolumeControl/releases/latest/download/HandVolumeControl-Linux.tar.gz"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
+  <a href="https://github.com/iqramalik12/GestureControl/releases/latest/download/HandVolumeControl-Linux.tar.gz"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
 </p>
 
 <p align="center">
@@ -105,7 +105,7 @@ The window can be resized. You need a webcam; close Zoom, Teams or other camera 
 
 ## Updates
 
-New versions appear under [Releases](https://github.com/iqramalik12/HandVolumeControl/releases). The download buttons above always give the newest version. On Windows, running the new Setup updates the installed app in place.
+New versions appear under [Releases](https://github.com/iqramalik12/GestureControl/releases). The download buttons above always give the newest version. On Windows, running the new Setup updates the installed app in place.
 
 ---
 
