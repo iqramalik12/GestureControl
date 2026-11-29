@@ -5,7 +5,7 @@
 <h1 align="center">Hand Volume Control</h1>
 
 <p align="center">
-  Control your computer's volume with your hand: no mouse, no keyboard, just your webcam.
+  Control your computer with your hand: volume, PowerPoint and PDF slides, and drawing on the screen. No mouse, no keyboard, just your webcam.
 </p>
 
 <p align="center">
@@ -53,14 +53,53 @@ Then open **Hand Volume Control** from your app menu. The volume uses `pactl` (P
 
 ## How to use
 
-| Gesture / key | What it does |
+The app has 4 modes. Press `1`, `2`, `3` or `4` in the app window, or hold **only your pinky out** (other fingers folded) for 1 second to go to the next mode. Press `H` in the app to see every gesture and shortcut.
+
+### 1. Volume
+
+| Gesture | What it does |
 | --- | --- |
 | Pinch thumb + index finger together | Volume down |
 | Spread them apart | Volume up |
 | Fold your little finger (pinky) down | Lock the volume |
+
+### 2. Slides (PowerPoint and PDF)
+
+Press `O` (or `0`) in the app window and choose your `.pptx` or `.pdf`. PowerPoint files open straight into the slide show.
+
+| Gesture | What it does |
+| --- | --- |
+| Swipe your open hand to the right | Next slide |
+| Swipe your open hand to the left | Previous slide |
+
+### 3. Drawing on the slides
+
+| Gesture / key | What it does |
+| --- | --- |
+| Only index finger up, hold still a moment, then move | Draw on top of the screen |
+| Index + middle finger up | Lift the pen (move without drawing) |
+| Open palm | Erase |
+| `K` / `+` / `-` / `E` | Next colour / thicker / thinner / eraser |
+| `X` | Clear all drawings |
+
+Drawings stay on screen until you clear them. On Windows they appear over the presentation; on macOS and Linux they show in the app window.
+
+### 4. Pause
+
+Your hand is ignored until you switch modes again.
+
+### Keys
+
+| Key | What it does |
+| --- | --- |
+| `1` `2` `3` `4` | Volume / Slides / Drawing / Pause |
+| `N` / `B` | Next / previous slide |
+| `H` | Show all gestures and shortcuts |
 | `C` | Switch camera mode (if the picture looks garbled or wrong) |
 | `F` | Fullscreen on/off |
 | `Q` or `Esc` | Quit |
+
+While a presentation is in front, hold `Ctrl+Alt` with the same key (for example `Ctrl+Alt+2`) — it works from any app.
 
 The window can be resized. You need a webcam; close Zoom, Teams or other camera apps first if the camera doesn't open. The app picks a working camera mode by itself and reconnects if the camera drops out; if the picture still looks wrong, press `C`.
 
